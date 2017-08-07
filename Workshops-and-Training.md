@@ -5,7 +5,7 @@
 * Geomatics 2009 - Canadian Institute of Geomatics ([http://www.geomatique2009.com/](http://www.geomatique2009.com/))
 * AWRA Spring Specialty Conference on GIS and Water Resources ([http://www.awra.org/meetings/Florida2010/](http://www.awra.org/meetings/Florida2010/))
 * 1st International MapWindow GIS Users and Developers Conference ([http://www.mapwindow.org/conference/2010/](http://www.mapwindow.org/conference/2010/))
-![](Workshops and Training_MapWindow2010.png)
+![](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/Workshops%20and%20Training_MapWindow2010.png?raw=true)
 
 ## Upcoming workshops and training opportunities on HydroDesktop include:
 * 19-23 July 2010: CUAHSI Biennial Water Science Congress ([http://www.cuahsi.org](http://www.cuahsi.org))
