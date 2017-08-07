@@ -1,5 +1,7 @@
 <div class="wikidoc">
 
+# HydroDesktop Quick Start Guide
+
 *   [HydroDesktop_Quick_Start_Guide_1.5.pdf](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/Documentation_HydroDesktop_Quick_Start_Guide_1.5.pdf?raw=true) - With a 15-minute walkthrough, this document illustrates how to discover, access, visualize and export hydrologic time series data using HydroDesktop. If you are a new HydroDesktop user, read this guide to get started.
 *   [Creating and Sharing a Sample Project](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/Documentation_Creating_Sample_Project.docx?raw=true) - This tutorial shows how to share your HydroDesktop data and analysis results by creating an online sample project package that can be installed by all HydroDesktop users.
 *   [Interpolate Precipitation - Elbe Watershed](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/Documentation_HD_exercise_precipitation_elbe_v1.5.pdf?raw=true) - This tutorial will help you create a raster map of precipitation using inverse distance weighted interpolation and calculate total precipitation in a watershed. (you can also download the tutorial in [Word](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/Documentation_HD_exercise_precipitation_elbe.docx?raw=true))
