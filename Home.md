@@ -18,16 +18,18 @@ HydroDesktop is a free software tool for finding time series of water and climat
 
 # Try It Now
 
-The best way to get familiarized with HydroDesktop is to download it and try it. Here is a [brief HydroDesktop tutorial](http://download.codeplex.com/Download?ProjectName=hydrodesktop&DownloadId=351650 "HydroDesktop Tutorial") by Tim Whiteaker that will help you get started. This tutorial is based on [HydroDesktop version 1.4.11 which you can download here](http://hydrodesktop.codeplex.com/releases/view/84174 "Download HydroDesktop"). Note that the current release of HydroDesktop runs natively on Microsoft Windows XP and Windows 7\. If you are using a Mac or Linux, please run HydroDesktop on a Windows emulator such as [Parallels](http://www.parallels.com/ "Parallels Web Site") or by dual boot using [Boot Camp](http://support.apple.com/kb/ht1461 "Boot Camp on Mac"). We are working on a cross-platform version. Watch for more information on this in the future.
+The best way to get familiarized with HydroDesktop is to download it and try it. Here is a [brief HydroDesktop tutorial](
+https://github.com/CUAHSI/HydroDesktop/blob/master/docs/Documentation_HydroDesktop%20Tutorial%20-%20Jacob's%20Well.pdf?raw=true) by Tim Whiteaker that will help you get started. This tutorial is based on [HydroDesktop version 1.4.11 which you can download here](http://hydrodesktop.codeplex.com/releases/view/84174 "Download HydroDesktop"). Note that the current release of HydroDesktop runs natively on Microsoft Windows XP and Windows 7\. If you are using a Mac or Linux, please run HydroDesktop on a Windows emulator such as [Parallels](http://www.parallels.com/ "Parallels Web Site") or by dual boot using [Boot Camp](http://support.apple.com/kb/ht1461 "Boot Camp on Mac"). We are working on a cross-platform version. Watch for more information on this in the future.
 
 # Get Involved
 
-This is an open project that is actively seeking partners to help with coding and testing. If you are interested in working with us on the project, please introduce yourself using the [Discussions](http://hydrodesktop.codeplex.com/Thread/List.aspx) tab. Also, you may want to start by reading the HydroDesktop [Functional Specifications](/wikipage?title=Functional%20Specifications&referringTitle=Home). Finally you may want to take a quick look at the [Presentations and Publications](/wikipage?title=Presentations%20and%20Publications&referringTitle=Home) that introduce and describe the project. We look forward to meeting you and working with you on this project!
+This is an open project that is actively seeking partners to help with coding and testing. If you are interested in working with us on the project, please introduce yourself using the [Discussions](http://hydrodesktop.codeplex.com/Thread/List.aspx) tab. Also, you may want to start by reading the HydroDesktop [Functional Specifications](
+https://github.com/CUAHSI/HydroDesktop/wiki/Developer-Documentation/Functional-Specifications). Finally you may want to take a quick look at the [Presentations and Publications](https://github.com/CUAHSI/HydroDesktop/wiki/Presentations-and-Publications) that introduce and describe the project. We look forward to meeting you and working with you on this project!
 
 *   Go to the Discussions Page [http://hydrodesktop.codeplex.com/Thread/List.aspx](http://hydrodesktop.codeplex.com/Thread/List.aspx) to introduce yourself
-*   Look at the [Database Structure](/wikipage?title=Database%20Structure&referringTitle=Home) for HydroDesktop
-*   Read the [Functional Specifications](/wikipage?title=Functional%20Specifications&referringTitle=Home)
-*   Look at the [Documentation](/documentation?referringTitle=Home) for HydroDesktop users and developers
+*   Look at the [Database Structure](https://github.com/CUAHSI/HydroDesktop/wiki/Database-Structure) for HydroDesktop
+*   Read the [Functional Specifications](https://github.com/CUAHSI/HydroDesktop/wiki/Developer-Documentation/Functional-Specifications)
+*   Look at the [Documentation](https://github.com/CUAHSI/HydroDesktop/wiki/Documentation) for HydroDesktop users and developers
 
 ![hydrodesktopoverview.png](http://i3.codeplex.com/download?ProjectName=hydrodesktop&DownloadId=136245 "hydrodesktopoverview.png")  
 
