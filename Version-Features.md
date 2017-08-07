@@ -1,5 +1,4 @@
 <div class="wikidoc">
-
 # Roadmap
 
 **Version 1.6 will include improved/updated existing functionality. Goals for version 1.6 include:**
