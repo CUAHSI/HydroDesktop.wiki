@@ -19,7 +19,7 @@ HydroDesktop is a free software tool for finding time series of water and climat
 # Try It Now
 
 The best way to get familiarized with HydroDesktop is to download it and try it. Here is a [brief HydroDesktop tutorial](
-https://github.com/CUAHSI/HydroDesktop/blob/master/docs/Documentation_HydroDesktop%20Tutorial%20-%20Jacob's%20Well.pdf?raw=true) by Tim Whiteaker that will help you get started. This tutorial is based on [HydroDesktop version 1.4.11 which you can download here](http://hydrodesktop.codeplex.com/releases/view/84174 "Download HydroDesktop"). Note that the current release of HydroDesktop runs natively on Microsoft Windows XP and Windows 7\. If you are using a Mac or Linux, please run HydroDesktop on a Windows emulator such as [Parallels](http://www.parallels.com/ "Parallels Web Site") or by dual boot using [Boot Camp](http://support.apple.com/kb/ht1461 "Boot Camp on Mac"). We are working on a cross-platform version. Watch for more information on this in the future.
+https://github.com/CUAHSI/HydroDesktop/blob/master/docs/Documentation_HydroDesktop%20Tutorial%20-%20Jacob's%20Well.pdf?raw=true) by Tim Whiteaker that will help you get started. This tutorial is based on [HydroDesktop version 1.4.11](http://hydrodesktop.codeplex.com/releases/view/84174 "Download HydroDesktop"). Note that the current release of HydroDesktop runs natively on Microsoft Windows XP and Windows 7\. If you are using a Mac or Linux, please run HydroDesktop on a Windows emulator such as [Parallels](http://www.parallels.com/ "Parallels Web Site") or by dual boot using [Boot Camp](http://support.apple.com/kb/ht1461 "Boot Camp on Mac"). We are working on a cross-platform version. Watch for more information on this in the future.
 
 # Get Involved
 
