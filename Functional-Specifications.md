@@ -3,11 +3,11 @@
 
 Version 1.0 of the HydroDesktop (HIS Desktop) Functional Specifications was released by the CUAHSI HIS project team in June 2009. 
 
-Download the document here: [HISDesktopFunctionalSpecifications.pdf](Functional Specifications_HISDesktopFunctionalSpecifications.pdf)
+Download the document here: [HISDesktopFunctionalSpecifications.pdf](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/Functional%20Specifications_HISDesktopFunctionalSpecifications.pdf?raw=true)
 
 This document gives an overview of the project and describes in some detail the key functions that are to be included in the first full release of the software. 
 
-![](Functional Specifications_functionalspecscover.png)
+![](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/Functional%20Specifications_functionalspecscover.png?raw=true)
 
 **Table of Contents**
 
