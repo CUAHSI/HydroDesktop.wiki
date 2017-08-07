@@ -1,5 +1,4 @@
 <div class="wikidoc">
-
 # Mailing list
 
 When you begin development of code for Hydrodesktop, please sign up for the developer mailing list:
