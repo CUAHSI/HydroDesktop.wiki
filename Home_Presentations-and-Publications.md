@@ -1,7 +1,5 @@
 <div class="wikidoc">
 
-* * *
-
 # HydroDesktop Related Presentations and Publications
 
 This page is for posting files and links to HydroDesktop related presentations and publications.
