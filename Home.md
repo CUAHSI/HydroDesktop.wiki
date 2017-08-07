@@ -8,7 +8,7 @@ HydroDesktop is a free and open source GIS enabled desktop application that help
 
 Please use the following citation to refer to HydroDesktop in your publications:
 
-`<span style="font-size:11pt">Ames, D.P., Horsburgh, J.S., Cao, Y., Kadlec, J., Whiteaker, T., and Valentine, D., 2012\. HydroDesktop: Web Services-Based Software for Hydrologic Data Discovery, Download, Visualization, and Analysis. _Environmental Modelling & Software._ Vol 37, pp 146-156\. [http://dx.doi.org/10.1016/j.envsoft.2012.03.013](http://dx.doi.org/10.1016/j.envsoft.2012.03.013)</span>`
+<span style="font-size:11pt">Ames, D.P., Horsburgh, J.S., Cao, Y., Kadlec, J., Whiteaker, T., and Valentine, D., 2012\. HydroDesktop: Web Services-Based Software for Hydrologic Data Discovery, Download, Visualization, and Analysis. _Environmental Modelling & Software._ Vol 37, pp 146-156\. [http://dx.doi.org/10.1016/j.envsoft.2012.03.013](http://dx.doi.org/10.1016/j.envsoft.2012.03.013)</span>
 
 _Development of HydroDesktop was/is supported by the following grants from the National Science Foundation: <span style="font-size:10pt">OCI-1148453, </span><span style="font-size:10pt">OCI-1148090, </span><span style="font-size:10pt">EAR-0622374, </span><span style="font-size:10pt">EPS-0814387, </span><span style="font-size:10pt">EPS-0919514.</span>_
 
