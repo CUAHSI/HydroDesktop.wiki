@@ -1,4 +1,5 @@
 <div class="wikidoc">
+
 # Roadmap
 
 **Version 1.6 will include improved/updated existing functionality. Goals for version 1.6 include:**
@@ -23,7 +24,7 @@ The following is a list of major features that have been added to, or are schedu
 
 <tr>
 
-<td>**Feature**</td>
+<td>** Feature **</td>
 
 <td>**Issue  
 Number**</td>
