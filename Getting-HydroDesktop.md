@@ -1,6 +1,6 @@
 <div class="wikidoc">
 
-#What is HydroDesktop?
+# What is HydroDesktop?
 
 HydroDesktop is a free and open source GIS enabled desktop application that helps you search for, download, visualize, and analyze hydrologic and climate data registered with the CUAHSI Hydrologic Information System. [Dr. Dan Ames](http://www.danames.com/ "Dan Ames' home page") is the lead developer of HydroDesktop.
 
