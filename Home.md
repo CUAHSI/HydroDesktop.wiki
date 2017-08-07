@@ -4,7 +4,7 @@
 
 HydroDesktop is a free and open source GIS enabled desktop application that helps you search for, download, visualize, and analyze hydrologic and climate data registered with the CUAHSI Hydrologic Information System. [Dr. Dan Ames](http://www.danames.com/ "Dan Ames' home page") is the lead developer of HydroDesktop.
 
-<span style="font-size:27px; font-weight:bold">Citation</span>
+**Citation**
 
 Please use the following citation to refer to HydroDesktop in your publications:
 
@@ -16,11 +16,11 @@ _Development of HydroDesktop was/is supported by the following grants from the N
 
 HydroDesktop is a free software tool for finding time series of water and climate data submitted by the hydrologic research community as well as water agencies and data curators around the world. This community publishes their data so that it can be searched by other users in this common geographic interface. Users can search for data by type, location, and within certain date ranges. Users can view the sources of data as well. All available data in a specific map area will be returned. Point locations for the data will be displayed on the map with respective metadata about the collections at those stations. Users can then download the data to explore it in graph or table form. Extensions enable more sophisticated on-screen analysis of downloaded data, including integration with R and OpenMI.  Users can also export data to their local computers for use in other programs. 
 
-<span style="font-size:27px; font-weight:bold">Try It Now</span>
+**Try It Now**
 
 The best way to get familiarized with HydroDesktop is to download it and try it. Here is a [brief HydroDesktop tutorial](http://download.codeplex.com/Download?ProjectName=hydrodesktop&DownloadId=351650 "HydroDesktop Tutorial") by Tim Whiteaker that will help you get started. This tutorial is based on [HydroDesktop version 1.4.11 which you can download here](http://hydrodesktop.codeplex.com/releases/view/84174 "Download HydroDesktop"). Note that the current release of HydroDesktop runs natively on Microsoft Windows XP and Windows 7\. If you are using a Mac or Linux, please run HydroDesktop on a Windows emulator such as [Parallels](http://www.parallels.com/ "Parallels Web Site") or by dual boot using [Boot Camp](http://support.apple.com/kb/ht1461 "Boot Camp on Mac"). We are working on a cross-platform version. Watch for more information on this in the future.
 
-<span style="font-size:27px; font-weight:bold">Get Involved</span>
+**Get Involved**
 
 This is an open project that is actively seeking partners to help with coding and testing. If you are interested in working with us on the project, please introduce yourself using the [Discussions](http://hydrodesktop.codeplex.com/Thread/List.aspx) tab. Also, you may want to start by reading the HydroDesktop [Functional Specifications](/wikipage?title=Functional%20Specifications&referringTitle=Home). Finally you may want to take a quick look at the [Presentations and Publications](/wikipage?title=Presentations%20and%20Publications&referringTitle=Home) that introduce and describe the project. We look forward to meeting you and working with you on this project!
 
