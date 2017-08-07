@@ -31,7 +31,7 @@ https://github.com/CUAHSI/HydroDesktop/wiki/Developer-Documentation/Functional-S
 *   Read the [Functional Specifications](https://github.com/CUAHSI/HydroDesktop/wiki/Developer-Documentation/Functional-Specifications)
 *   Look at the [Documentation](https://github.com/CUAHSI/HydroDesktop/wiki/Documentation) for HydroDesktop users and developers
 
-![hydrodesktopoverview.png](http://i3.codeplex.com/download?ProjectName=hydrodesktop&DownloadId=136245 "hydrodesktopoverview.png")  
+![hydrodesktopoverview.png](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/Home_hydrodesktopoverview.png?raw=true)  
 
 # Project Overview
 
@@ -39,11 +39,11 @@ The U.S. National Science Foundation supported Consortium of Universities for th
 
 The key elements of the HIS software stack are shown in the following figure prepared by Stephen Brown.
 
-![CUAHSI HIS Components](http://download.codeplex.com/download?ProjectName=hydrodesktop&DownloadId=227711)
+![CUAHSI HIS Components](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/Home_CUAHSI-HIS_Tri.png?raw=true)
 
 HydroDesktop is a local (i.e. not server-based) client side software tool that provides a highly usable level of access to HIS Services. The software provides several capabilities including data query, map-based visualization, data download, local data maintenance, editing, graphing, data export to selected model-specific data formats, linkage with integrated modeling systems such as OpenMI, and ultimately upload to the HIS server from the local desktop software.  
 
-![hydrodesktopdiagram.png](http://i3.codeplex.com/download?ProjectName=hydrodesktop&DownloadId=79777 "hydrodesktopdiagram.png")  
+![hydrodesktopdiagram.png](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/Home_hydrodesktopdiagram.png?raw=true)  
 
 # Development Approach
 
@@ -55,12 +55,12 @@ This development approach is a common approach used by open source projects beca
 
 This project is receiving support from a number of agencies and complementary efforts including:  
 
-![cuahsi_logo_sm.gif](http://i3.codeplex.com/download?ProjectName=hydrodesktop&DownloadId=79806 "cuahsi_logo_sm.gif")  
+![cuahsi_logo_sm.gif](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/Home_cuahsi_logo_sm.gif?raw=true)  
 
 ![TeamCity](http://www.jetbrains.com/img/logo.gif) Jet Brains granted a license to Team City Continuous Build Server
 
 ![Eureka Log](http://www.eurekalog.com/images/logo.png) EurekaLog has granted a license for automated exception reporting system
 
- ![Idaho EPSCOR](http://download-codeplex.sec.s-msft.com/Download?ProjectName=hydrodesktop&DownloadId=419057)
+ ![Idaho EPSCOR](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/Home_Idaho_epscor_logo.jpg?raw=true)
 
 </div>
