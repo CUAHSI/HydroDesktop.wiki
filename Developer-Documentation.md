@@ -4,7 +4,7 @@
 
 When you begin development of code for Hydrodesktop, please sign up for the developer mailing list:
 
-*   Sign up at: [https://lists.sdsc.edu/mailman/listinfo/his-developers](/wikipage?title=https%3a%2f%2flists.sdsc.edu%2fmailman%2flistinfo%2fhis-developers&referringTitle=Developer%20Documentation)
+*   Sign up at: [https://lists.sdsc.edu/mailman/listinfo/his-developers](https://lists.sdsc.edu/mailman/listinfo/his-developers)
     *   or send a message to his-sysinfo-request (at) sdsc.edu with the subject help
 
 Also, watch the codeplex discussions
