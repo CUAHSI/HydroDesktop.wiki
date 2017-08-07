@@ -1,7 +1,5 @@
 <div class="wikidoc">
 
-# Getting HydroDesktop
-
 This page gives instructions on how to access the HydroDesktop application and source code.
 
 ## Downloading the Installer
