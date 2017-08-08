@@ -587,8 +587,8 @@ HIS Conf.](http://his.cuahsi.org/conference2011/) </td>
 </table>
 
 **[HydroDesktop 1.3 New Feature specification (.doc)  
-](http://download.codeplex.com/Download?ProjectName=hydrodesktop&DownloadId=296282 "HydroDesktop 1.3 New Features (word document)")**
+](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/Version%20Features_HD_1.3_Features.docx?raw=true)**
 
-[**HydroDesktop 1.3 New Feature specification (.pdf)**](http://download.codeplex.com/Download?ProjectName=hydrodesktop&DownloadId=296283)
+[**HydroDesktop 1.3 New Feature specification (.pdf)**](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/Version%20Features_HD_1.3_Features.pdf?raw=true)
 
 </div>
