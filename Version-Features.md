@@ -24,41 +24,41 @@ The following is a list of major features that have been added to, or are schedu
 
 <tr>
 
-<td>** Feature **</td>
+<td>Feature</td>
 
-<td>**Issue  
-Number**</td>
+<td>Issue  
+Number</td>
 
-<td>**Version 0.7  
-Final **</td>
+<td>Version 0.7  
+Final</td>
 
-<td>**Version 1.0  
-Final **</td>
+<td>Version 1.0  
+Final</td>
 
-<td>**Version 1.1  
-Alpha**</td>
+<td>Version 1.1  
+Alpha</td>
 
-<td>**Version 1.1  
-Final **</td>
+<td>Version 1.1  
+Final</td>
 
-<td>**Version 1.2  
-Final **</td>
+<td>Version 1.2  
+Final</td>
 
 <td>
 
-**Version 1.3**
+Version 1.3
 
 </td>
 
 <td>
 
-**Version 1.4 Final**
+Version 1.4 Final
 
 </td>
 
 <td>
 
-**Version 1.5**
+Version 1.5
 
 </td>
 
