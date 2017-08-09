@@ -4,7 +4,8 @@ Status
 * Testing - Under Initial development. 
 * Needs Help - No longer has an active responsible party
 
-|| Plug-In Name|| Developer(s) || Status || Info Last Updated || Has Help File ||
+| Plug-In Name | Developer(s) | Status | Info Last Updated | Has Help File |
+| ------ | ------ | ------ | ------ | ------ |
 |  EditView | Edward0078 | Active |  Sept 2010 | no |
 |  ExportToCsv |  jd29877 | Stable | Sept 2010 | yes |
 |  FetchBasemap |  jseppi | Stable | Sept 2010 | no |
