@@ -114,11 +114,11 @@ Testing procedure 2
 
 <tr>
 
-<td>**SiteName**</td>
+<td>SiteName</td>
 
-<td>**VarName**</td>
+<td>VarName</td>
 
-<td>**DataType**</td>
+<td>DataType</td>
 
 </tr>
 
@@ -455,8 +455,8 @@ Testing procedure 1:
   3.  Check that the table of contents includes the following items:
 
 * **General concepts**: WaterOneFlowService, Data Management, Search, Projects, Getting Help
-* **Guide Books:**        Search and download data, Table tab, Using the Orb, Working with Databases
-* **Extensions:**           EPA Tools, Fetch Basemap, HydroModeler, HydroR, Graph Tab, Edit View Tab, Metadata Fetcher
+* **Guide Books:** Search and download data, Table tab, Using the Orb, Working with Databases
+* **Extensions:** EPA Tools, Fetch Basemap, HydroModeler, HydroR, Graph Tab, Edit View Tab, Metadata Fetcher
 * **Version History**
 
 Testing procedure 2:
@@ -490,7 +490,7 @@ Output
 
 The output of this function should be:
 
-The new window ("About HydroDesktop) will be popped up that shows the current version and web site of HydroDesktop.
+The new window ("About HydroDesktop") will be popped up that shows the current version and web site of HydroDesktop.
 
 Testing procedure 5:
 
