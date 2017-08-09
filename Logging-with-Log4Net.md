@@ -8,12 +8,12 @@ See [http://logging.apache.org/log4net/release/manual/introduction.html](http://
 ## Initial Code 
 In one class add the attribute 
 
-{{
+{%
 Using ... statements
 
 // Load the configuration from the 'wateroneflow.logging.log4net' file
 [assembly: log4net.Config.XmlConfigurator(ConfigFile = "wateroneflow.logging.log4net", Watch = true)](assembly_-log4net.Config.XmlConfigurator(ConfigFile-=-_wateroneflow.logging.log4net_,-Watch-=-true))
-}}
+%}
 
 After the class definition:
 
