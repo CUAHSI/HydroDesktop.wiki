@@ -76,7 +76,7 @@ If you create a "tag" (svnCopy), then you can create a custom build script custo
 # Testing
 Things that need to be tested:
 * Manual testing for Functional Approval:
-	* Run HydroDesktop Quick Start Guide [http://hydrodesktop.codeplex.com/documentation](http___hydrodesktop.codeplex.com_documentation)
+	* Run HydroDesktop Quick Start Guide [HydroDesktop Quick Start Guide](https://github.com/CUAHSI/HydroDesktop/wiki/HydroDesktop-Quick-Start-Guide)
 * Other Manual tasks (at present)
 # Does .NET framework get correctly installed on machines that don't have .NET Framework 2.0 or 3.5?
 # Launch HydroDesktop on 32bit and 64bit Windows operating systems.
