@@ -23,6 +23,7 @@ Following scenarios require detailed testing:
 * ASK user where to create a new project
 	* should discourage writing to the "default" project
 Expected behavior: User starts HydroDesktop. The file c:\\Program Files\CUAHSI HIS\HydroDesktop\projects\default\Default.dspx is opened.
+
 Exceptional cases:
 * Default.hdprj file doesn't exist
 * DataRepository.sqlite database specified in the Default.hdprj file doesn't exist
@@ -33,6 +34,7 @@ Exceptional cases:
 	* Update if needed.
 	* validate paths to informationversion. 
 Expected behavior: User starts HydroDesktop. The file c:\\Program Files\CUAHSI HIS\HydroDesktop\projects\default\Default.hdprj is opened.
+
 Exceptional cases:
 * Default.hdprj file doesn't exist 
 	* (ask user to create a select project, or create a new project)
@@ -43,6 +45,7 @@ Expected behavior:
   1. User specifies the path of the new hdprj file. 
   2. The new hdprj file is opened with default base map shapefiles. 
   3. A new default SQLite database in the same folder as the new project is also created.
+
 Exceptional cases: 
 * The user doesn't have write permission for the specified folder
 
@@ -53,6 +56,7 @@ Expected behavior:
   2. The map layers are loaded according to the hdprj file. 
   3. The database connection is set according to the hdprj file and the theme layers are loaded. 
   4. Plugins are activated or deactivated according to the hdprj file.
+
 Exceptional cases:
 * The existing hdprj file is in incorrect format (changes have been made by external editor)
 * Some of the shapefiles specified in the hdprj file don't exist
@@ -79,6 +83,7 @@ Expected behavior:
   *  warning if this is not in the same directory as the project
 *  Changed database Event is posted.
   *   All plugins and user controls are refreshed to use the modified database connection.
+
 Exceptional cases:
 * The SQLite database file is in incorrect format.
 
@@ -87,6 +92,7 @@ Expected behavior:
 *  dialog appears, opened in same directory as project (or in database directory?)
   *  The user specifies the name of the new database. 
 *  The new SQLite database is created by copying the dbTemplate.bin file. 
+
 Exceptional cases:
 * The user doesn't have write permission for the specified folder
 
