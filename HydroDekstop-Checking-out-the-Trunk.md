@@ -1,6 +1,7 @@
 # Checking out the Working Source code branch
 In order to work with HD, you will check out "hydrodesktop/trunk"
 ![](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/HydroDekstop%20Checking%20out%20the%20Trunk_svn_checkouttrunk.JPG?raw=true)
+
 **If you check out the top level, use OMIT EXTERNALS** or you will get a loop
 
 These directories will be created :
