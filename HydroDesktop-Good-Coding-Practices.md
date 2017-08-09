@@ -2,6 +2,7 @@ This will be a page that lists some best practices
 
 # General
 **Directories**
+
 Use the HydroDekstop methods. If you need a directory, ask if it can be added. That way if we change them
 * project
 	* Apply to a specific project
@@ -16,6 +17,7 @@ Use the HydroDekstop methods. If you need a directory, ask if it can be added. T
 	* clean up after yourself
 
 **Fixed Strings**
+
 In order to allow for customization, item names, like the name of a plug-in (or in the future label names) should be stored in a location that can be edited
 .Net provides two types:
 * settings.settings (will become app.config or xxx.dll.config)
@@ -25,6 +27,7 @@ In order to allow for customization, item names, like the name of a plug-in (or 
 	* Items like the name of the plug-in 
 
 * settings examples
+
 If you have a filename or directory, 
 Use .NetSettings settings
 
