@@ -114,11 +114,11 @@ Testing procedure 2
 
 <tr>
 
-<td> **SiteName** </td>
+<td> ** SiteName ** </td>
 
-<td> **VarName** </td>
+<td> ** VarName ** </td>
 
-<td> **DataType** </td>
+<td> ** DataType ** </td>
 
 </tr>
 
