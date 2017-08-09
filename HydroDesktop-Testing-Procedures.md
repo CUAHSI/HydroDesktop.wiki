@@ -366,11 +366,11 @@ _Procedure by Yoori Choi, 9/6/2011_
 
 _(Data for this test are included with the installer.)_
 
-    1. Go to HydroDesktop Help - Extensions - HydroModeler
+  1. Go to HydroDesktop Help - Extensions - HydroModeler
 
-    2. Open an existing model and accessing the output data  **Run Tutorial 1** - Quick Start in HydroModeler help
+  2. Open an existing model and accessing the output data  **Run Tutorial 1** - Quick Start in HydroModeler help
 
-    3. Creating and running a model configuration  **Run Tutorial 2** - Creating and running a model configuration
+  3. Creating and running a model configuration  **Run Tutorial 2** - Creating and running a model configuration
 
 ## Web Map (Fetch Basemap) ##
 
