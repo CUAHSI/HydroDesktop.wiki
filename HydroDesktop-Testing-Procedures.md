@@ -2,8 +2,8 @@
 
 Before approving a release as a 'Recommended release', following integration testing procedures must pass. This is a "base line" set of tests to act as a "sanity check" to make sure the basic functions are working in HydroDesktop. 
 
-## General Guidelines
-## Sample Files for Testing ##
+ 
+## General Guidelines ##
 
 
 Run the testing procedures as a regular, non-privileged user (log-in as admin, install HydroDesktop, log-out, log-in as a regular user, start HydroDesktop.
