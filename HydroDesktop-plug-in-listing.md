@@ -22,9 +22,10 @@ Status
 | ToolBox |  **who** | **status** | Sept 2010 | no |
 
 Tools! 
+
 | Tool Name |  **who** | **status** | Info Last Updated |
 | ------ | ------ | ------ | ------ |
-| HydroForecaster |  Tevaganthan | **status** | Sept 2010 |
+| HydroForecaster | Tevaganthan | **status** | Sept 2010 |
 
 
 
@@ -33,5 +34,6 @@ Tools!
 
 # Removed Plug-Ins
 the svn path may be hidden and not visible via http browse
-|| Plug-In Name|| svn path || Reason ||
-|  Search  | Source/Plugins/Search   | Replaced by Search2 |
+
+| Plug-In Name | svn path | Reason |
+|  Search  | Source/Plugins/Search | Replaced by Search2 |
