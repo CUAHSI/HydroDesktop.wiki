@@ -534,7 +534,7 @@ Testing procedure 2  - Save Project
   3.  Select Yes.
   4.  All existing data layers are removed from the map and a new project is created.
 
-## Interpolation - Kriging ##
+## Interpolation - Kriging ##
 
 Run the [Interpolate Precipitation](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/Documentation_HD_exercise_precipitation_elbe_v1.5_final.docx?raw=true) in a Watershed exercise
 
