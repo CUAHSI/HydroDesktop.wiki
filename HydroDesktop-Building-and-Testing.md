@@ -53,7 +53,7 @@ Steps:
 In the section EXCLUDED SOLUTIONS edit the item group. To test, run a clean
 "msbuild /t:Clean  BuildHydroDesktop.proj" and look to see if your project was excluded.
 
-{{	
+```sh	
 	<ItemGroup>
 	   <excludedSolution Include="$(SourceDirectory)\Source\Libraries\UserControls\HydroDesktopControls.sln" />
 	   <excludedSolution Include="$(SourceDirectory)\**\Search2.sln" />
@@ -61,14 +61,14 @@ In the section EXCLUDED SOLUTIONS edit the item group. To test, run a clean
 	   <excludedSolution Include="$(SourceDirectory)\****\HydroModeler\****\**.sln" />
 	   <excludedSolution Include="$(SourceDirectory)\**\RibbonSamplePlugin.sln"/>
 	</ItemGroup>
-}}
+```
 Examples:
 * several solutions lists are built
-	* 		    Project/Solution with Single Solution:
-******		       $(SourceDirectory)\****\Search2.sln
-**			Item with Multiple Soultions
-******			   $(SourceDirectory)\****\HydroModeler 2.0\****\**.sln
-******			   $(SourceDirectory)\****\PROJECTDIRECTORY\****\**.sln
+	* Project/Solution with Single Solution:
+            * $(SourceDirectory)\****\Search2.sln
+        * Item with Multiple Soultions
+            * $(SourceDirectory)\****\HydroModeler 2.0\****\**.sln
+            * $(SourceDirectory)\****\PROJECTDIRECTORY\****\**.sln
 			
 * Commit
 If you create a "tag" (svnCopy), then you can create a custom build script customized to add only your plug ins
