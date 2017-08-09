@@ -7,4 +7,4 @@ to Binaries/System.Data.SQLite.DLL
 
 I've tried to force a load of the 64bit dll with a Assembly.LoadFrom("System.Data.SQLite.DLL"), but it's loaded earlier than I can dynamically load it (or I'm doing it incorrectly).
 
-In the Hydrodesktop.Data/PlugIntests  project checks this and copies on [Setup](Setup)the setup copies this over, but it's not practical for developers.
+In the Hydrodesktop.Data/PlugIntests  project checks this and copies on the setup copies this over, but it's not practical for developers.
