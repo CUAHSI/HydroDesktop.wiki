@@ -2,7 +2,7 @@
 
 Before approving a release as a 'Recommended release', following integration testing procedures must pass. This is a "base line" set of tests to act as a "sanity check" to make sure the basic functions are working in HydroDesktop. 
 
-## General Guidelines ##
+## General Guidelines
 
 Run the testing procedures as a regular, non-privileged user (log-in as admin, install HydroDesktop, log-out, log-in as a regular user, start HydroDesktop.
 
@@ -13,7 +13,7 @@ To test correct processing of dates, times and numbers, it is recommended to als
 
 Use the following shapefiles, project files and databases for the testing:
 
-** Jacobs_Well_Spring **  (Jacob's Well Spring project  - includes water temperature, discharge and precipitation data from the Blanco river watershed in Texas used in the HydroDesktop tutorial. This project comes pre-installed with HydroDesktop 1.4\. When you start HydroDesktop, select ** Open Existing Project - Jacobs_Well_Spring **.
+**Jacobs_Well_Spring**  (Jacob's Well Spring project  - includes water temperature, discharge and precipitation data from the Blanco river watershed in Texas used in the HydroDesktop tutorial. This project comes pre-installed with HydroDesktop 1.4\. When you start HydroDesktop, select ** Open Existing Project - Jacobs_Well_Spring **.
 
 ** elbe ** (Labe/Elbe river watershed - includes river catchments and administrative regions of the Czech Republic. This project comes pre-installed with HydroDesktop 1.4\. When you start HydroDesktop, select ** Open Existing Project - elbe **.
 
