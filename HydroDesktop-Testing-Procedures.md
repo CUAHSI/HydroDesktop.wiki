@@ -366,15 +366,15 @@ _Procedure by Yoori Choi, 9/6/2011_
 
 _(Data for this test are included with the installer.)_
 
-  _1\. Go to HydroDesktop Help - Extensions - HydroModeler
+    1. Go to HydroDesktop Help - Extensions - HydroModeler
 
-  _2\. Open an existing model and accessing the output data_ **Run Tutorial 1** - Quick Start in HydroModeler help
+    2. Open an existing model and accessing the output data  **Run Tutorial 1** - Quick Start in HydroModeler help
 
-  _3\. Creating and running a model configuration              _ **Run Tutorial 2** - Creating and running a model configuration
+    3. Creating and running a model configuration  **Run Tutorial 2** - Creating and running a model configuration
 
 ## Web Map (Fetch Basemap) ##
 
- _Procedure by Jiri Kadlec, 9/5/2011_
+_Procedure by Jiri Kadlec, 9/5/2011_
 
 Limitations:
 
@@ -437,187 +437,107 @@ The output of this function should be:
 
 ## Metadata Fetcher ##
 
-<div>_Procedure  by Jiri Kadlec__, 10/3/2011_</div>
+_Procedure  by Jiri Kadlec, 10/3/2011_
 
-<div>Testing  procedure 1</div>
+Testing  procedure 1
 
-<div>Run the tutorial [Unpublished Web Services Tutorial](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/Documentation_Unpublished_Web_Services_Tutorial_1.5.pdf?raw=true) - use the Service URL:</div>
-
-<div>http://drought.usu.edu/SNOTEL/cuahsi_1_1.asmx</div>
+Run the tutorial [Unpublished Web Services Tutorial](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/Documentation_Unpublished_Web_Services_Tutorial_1.5.pdf?raw=true) - use the Service URL:
+http://drought.usu.edu/SNOTEL/cuahsi_1_1.asmx
 
 ## Help Files ##
 
-<div>_Procedure by Jiri Kadlec, 9/23/2011 (updated by Yoori Choi, 10/5/2011)_</div>
+_Procedure by Jiri Kadlec, 9/23/2011 (updated by Yoori Choi, 10/5/2011)_
 
-<div>Testing procedure 1:</div>
-
-<div>
+Testing procedure 1:
 
   1.  Select the Help tab
   2.  Click User Guide
   3.  Check that the table of contents includes the following items:
-
-</div>
-
-<div>
 
 * **General concepts**: WaterOneFlowService, Data Management, Search, Projects, Getting Help
 * **Guide Books:**        Search and download data, Table tab, Using the Orb, Working with Databases
 * **Extensions:**           EPA Tools, Fetch Basemap, HydroModeler, HydroR, Graph Tab, Edit View Tab, Metadata Fetcher
 * **Version History**
 
-<div>Testing procedure 2:</div>
+Testing procedure 2:
 
-<div>
+  1. Select the Help tab
+  2. Click Forum
 
-1.  Select the Help tab
-2.  Click Forum
+Output
 
-</div>
+The output of this function should be:
 
-</div>
+It will point to a "Discussion" tab from HydroDesktop Codeplex page (http://hydrodesktop.codeplex.com)
 
-<div>Output</div>
+Testing procedure 3:
 
-<div>The output of this function should be:</div>
+  1.  Select the Help tab
+  2.  Click Issues
 
-<div>It will point to a "Discussion" tab from HydroDesktop Codeplex page (http://hydrodesktop.codeplex.com)</div>
+Output
 
-<div>
+The output of this function should be:
 
-<div>
+It will point to a "Issue Tracker" tab from HydroDesktop Codeplex page (http://hydrodesktop.codeplex.com)
 
-<div>Testing procedure 3:</div>
+Testing procedure 4:
 
-</div>
+  1.  Select the Help tab
+  2.  Click About
 
-<div>
+Output
 
-<div>
+The output of this function should be:
 
-1.  Select the Help tab
-2.  Click Issues
+The new window ("About HydroDesktop) will be popped up that shows the current version and web site of HydroDesktop.
 
-</div>
+Testing procedure 5:
 
-</div>
+  1.  Select the Help tab
+  2.  Click Submit Comment
 
-<div>Output</div>
+Output 
 
-<div>The output of this function should be:</div>
+The output of this function should be:
 
-<div>It will point to a "Issue Tracker" tab from HydroDesktop Codeplex page (http://hydrodesktop.codeplex.com)</div>
+It will point to a "Contact Us" page from HIS project page (http://his.cuahsi.org) then you can use the form for questions, comments, or anything related to CUAHSI HIS.
 
-<div>
+## Project Files ##
 
-<div>
+_Procedure by Jiri Kadlec, 9/23/2011_
 
-<div>Testing procedure 4:</div>
+Testing procedure 1 - Open Existing Project
 
-</div>
-
-<div>
-
-<div>
-
-1.  Select the Help tab
-2.  Click About
-
-</div>
-
-</div>
-
-<div>Output</div>
-
-<div>The output of this function should be:</div>
-
-<div>The new window ("About HydroDesktop) will be popped up that shows the current version and web site of HydroDesktop.</div>
-
-<div>
-
-<div>
-
-<div>Testing procedure 5:</div>
-
-</div>
-
-</div>
-
-</div>
-
-<div>
-
-<div>
-
-<div>
-
-1.  Select the Help tab
-2.  Click Submit Comment
-
-</div>
-
-</div>
-
-<div>Output</div>
-
-<div>The output of this function should be:</div>
-
-<div>It will point to a "Contact Us" page from HIS project page (http://his.cuahsi.org) then you can use the form for questions, comments, or anything related to CUAHSI HIS.</div>
-
-</div>
-
-</div>
-
-* * *
-
-**Project Files**
-
-<div>_Procedure by Jiri Kadlec, 9/23/2011_</div>
-
-<div>Testing procedure 1 - Open Existing Project</div>
-
-<div>
-
-1.  Download and unzip the attached file [Czechia.zip](http://download.codeplex.com/Download?ProjectName=hydrodesktop&DownloadId=314757).
-2.  Open HydroDesktop
-3.  In the welcome screen, Select Open Existing Project and click the Browse ... button.
-4.  Select the file "Czechia.dspx" in the unzipped folder.
-5.  Check that there are following layers in the map: Prague Climate Data, Online Basemap, Reservoirs, Rivers, Districts, Regions, Czechia
-6.  Select the Graph tab. Check that there are 5 series in the selection tool (3 Precipitation series and 2 snow depth series). Select the first series to view the graph.
-7.  Select the Table tab. The table shows the series.
-8.  Select the Edit tab. The series is shown in the plot of the Edit View.
+  1.  Download and unzip the attached file [Czechia.zip](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/TestingProcedures_Czechia.zip?raw=true).
+  2.  Open HydroDesktop
+  3.  In the welcome screen, Select Open Existing Project and click the Browse ... button.
+  4.  Select the file "Czechia.dspx" in the unzipped folder.
+  5.  Check that there are following layers in the map: Prague Climate Data, Online Basemap, Reservoirs, Rivers, Districts, Regions, Czechia
+  6.  Select the Graph tab. Check that there are 5 series in the selection tool (3 Precipitation series and 2 snow depth series). Select the first series to view the graph.
+  7.  Select the Table tab. The table shows the series.
+  8.  Select the Edit tab. The series is shown in the plot of the Edit View.
 
 Testing procedure 2  - Save Project
 
-1.  In the legend right-click on regions and select Labeling - label setup
-2.  In Field Names list box, double click on NAME_1 and click OK. The labels of the regions are shown.
-3.  In the application menu select Save Project As. Save the project as Czechia2.dspx.
-4.  Close HydroDesktop
-5.  Re-Open HydroDesktop. Select 'Open Existing Project' and double-click on Czechia2.
-6.  Check that the labels of the regions are shown in the map.
-
-</div>
+  1.  In the legend right-click on regions and select Labeling - label setup
+  2.  In Field Names list box, double click on NAME_1 and click OK. The labels of the regions are shown.
+  3.  In the application menu select Save Project As. Save the project as Czechia2.dspx.
+  4.  Close HydroDesktop
+  5.  Re-Open HydroDesktop. Select 'Open Existing Project' and double-click on Czechia2.
+  6.  Check that the labels of the regions are shown in the map.
 
  Testing procedure 3 - New Project
 
-1.  In the file menu select New.
-2.  A message "Save changes to existing project?" is shown
-3.  Select Yes.
-4.  All existing data layers are removed from the map and a new project is created.
+  1.  In the file menu select New.
+  2.  A message "Save changes to existing project?" is shown
+  3.  Select Yes.
+  4.  All existing data layers are removed from the map and a new project is created.
 
-* * *
+## Interpolation - Kriging ##
 
-** Interpolation - Kriging**
+Run the [Interpolate Precipitation](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/Documentation_HD_exercise_precipitation_elbe_v1.5_final.docx?raw=true) in a Watershed exercise
 
-Run the [Interpolate Precipitation](http://download.codeplex.com/Download?ProjectName=hydrodesktop&DownloadId=364300) in a Watershed exercise
+## HydroDesktop Tutorial ##
 
-* * *
-
-**HydroDesktop Tutorial  
-**
-
-Run the [](http://download.codeplex.com/Download?ProjectName=hydrodesktop&DownloadId=345721)[HydroDesktop Tutorial - Jacob's Well](http://download.codeplex.com/Download?ProjectName=hydrodesktop&DownloadId=351650) exercise
-
-* * *
-
-</div>
+Run the [HydroDesktop Tutorial - Jacob's Well](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/Documentation_HydroDesktop%20Tutorial%20-%20Jacob's%20Well.pdf?raw=true) exercise
