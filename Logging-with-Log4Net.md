@@ -7,6 +7,7 @@ If you use log4net, you can turn logging on and off without having to recompile 
 See [http://logging.apache.org/log4net/release/manual/introduction.html](http://logging.apache.org/log4net/release/manual/introduction.html) for more details
 ## Initial Code 
 In one class add the attribute 
+
 {{
 Using ... statements
 
@@ -15,6 +16,7 @@ Using ... statements
 }}
 
 After the class definition:
+
 {{
   public class Service_1_0 : WebService, IService_1_0
     {
@@ -25,17 +27,21 @@ After the class definition:
 }}
 
 Generally log an error message:
+
 {{  log.Error("Cannot retrieve information from connection " + e.Message + spatialTableAdapter.Connection.DataSource);
 }}
 or
+
  {{ log.Fatal("Cannot retrieve information from connection " + e.Message + spatialTableAdapter.Connection.DataSource);
 }}
 
 or 
+
  {{ log.Debug("Location Parameter:" + location.ToString());
 }}
 
 or log a query (beware of nulls, so use  C# Conditional Operator ( ?: ) and Null-Coalescing Operator ( ?? ) 
+
  {{ queryLog.InfoFormat("Location: {0}  variable:{1} begin:{2} end{3}",  location ?? String.Empty, variable?? String.Empty,
 beginDate?? string.Empty, endDate?? string.Empty) 
 }}
