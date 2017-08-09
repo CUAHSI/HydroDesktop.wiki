@@ -55,8 +55,6 @@ Testing Procedure 2 - View attribute table _(continue from 'Map Functions testin
   9.  The table shows 6199 rows selected
   10.  Close the attribute table. the perenninal rivers of Mexico are also highlighted on the map.
 
-* * *
-
 ## Data Discovery (Search and Download) ##
 
 __Procedure by Jiri Kadlec, 9/20/2011 (updated by YooriChoi, 10/6/2011, updated by Jiri Kadlec 1/24/2012)  
@@ -174,7 +172,7 @@ Click Close to close the attribute table editor. Notice that the selected time s
 
 Testing procedure 3 - Data Download (_continued from testing procedure 2_)
 
-1.  In the _Search_ tab, Click ** Download **.
+1.  In the _Search_ tab, Click **Download**.
 2.  Dismiss the message box and hide the download manager when it is finished.
 3.  Once the download is complete, the sites with downloaded data are highlighted in green color.
 4.  Click the Graph tab in the ribbon to activate it.
@@ -182,15 +180,13 @@ Testing procedure 3 - Data Download (_continued from testing procedure 2_)
 6.  Place a check next to Temperature at Jacob’s Well Spring.
 7.  Two water temperature series are visible in the graph.
 
-* * *
-
 ## Data Export ##
 
 _Procedure by Yoori Choi, 9/22/2011 (updated by Jiri kadlec, 10/2/2011)_
 
 HydroDesktop Project/Data to use for this test:
 
-[Jacobs_Well_Spring.zip](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/TestingProcedures_Jacobs_Well_Spring.zip?raw=true)**_(zip file contains the project file, database and all required files). You can use the sample Jacobs_Well_Spring project that comes with HydroDesktop instead.  
+**[Jacobs_Well_Spring.zip](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/TestingProcedures_Jacobs_Well_Spring.zip?raw=true)**_(zip file contains the project file, database and all required files). You can use the sample Jacobs_Well_Spring project that comes with HydroDesktop instead.  
 _
 
 Testing procedure 1
@@ -211,8 +207,6 @@ Output
 The output of this function should be: 
 
 Your exported 'Hays County Streamflow export data' csv file is located in your computer. 
-
-* * *
 
 ## Table View ##
 
@@ -235,8 +229,6 @@ Output
 The output of this function should be:
 
 About 19894 data values will be shown in a tabular form.
-
-* * *
 
 ## Graph View ##
 
@@ -262,8 +254,6 @@ Testing procedure 1 _(continue from 'Table View' testing procedure 1)_
   10.  Click the "Full Date Range" option then it will reset the plot to the full date range.
   11.  To save a copy of the image to disk, right click on the plot window and select "Save Image As". A file dialog will open asking you where you want to store the image. Select a location to which you want to save the image, select a desired file type, give your image name, and then click the "Save" button to save it to disk.
 
-* * *
-
 ## Edit View ##
 
 _Procedure by Yoori Choi, 10/4/2011 (Updated by Jiri Kadlec, 2/21/2012)  
@@ -271,13 +261,13 @@ _
 
 HydroDesktop Project/Data to use for this test:
 
-** [Dry_Creek.zip](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/TestingProcedures_Dry_Creek.zip?raw=true) ** _(zip file contains the project file, database and all required files)_ _You can also use the sample Jacobs_Well_Spring project that comes with HydroDesktop instead._
+**[Dry_Creek.zip](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/TestingProcedures_Dry_Creek.zip?raw=true)** _(zip file contains the project file, database and all required files)_ _You can also use the sample Jacobs_Well_Spring project that comes with HydroDesktop instead._
 
 Limitations: Saving of values is slow for very large series (with > 100,000 data values)
 
-** _Edit View - Testing procedure 1_ **
+**_Edit View - Testing procedure 1_**
 
-  1.  Open the project ** Dry_Creek.dspx **
+  1.  Open the project **Dry_Creek.dspx**
   2.  Ensure Edit plugin is activated 
   3.  Select a data series in the Series Selection tool 
   4.  Click "Edit Series" button 
@@ -289,7 +279,7 @@ The output of this function should be:
 
 Any value greater than '15' will be marked as a red dot on the graph.
 
-** _Edit View - Testing procedure 2_ **
+**_Edit View - Testing procedure 2_**
 
   1.  Ensure Edit plugin is activated 
   2.  Select a data series in the Series Selection tool 
@@ -305,7 +295,7 @@ The output of this function should be:
 
 The original data value will be subtracted by 10 and updated with a new value.
 
-** _Edit View - Testing Procedure 3_ **
+**_Edit View - Testing Procedure 3_**
 
   1.  Ensure Edit plugin is activated 
   2.  Select a Discharge data series in the Series Selection tool 
@@ -321,7 +311,7 @@ The output of this function should be:
 
 The QualifierCode is set to "MyCode" in all selected rows
 
-** _Edit View - Testing procedure 4_ **
+**_Edit View - Testing procedure 4_**
 
   1.  Ensure that the Edit plugin is activated
   2.  Select a data series in the series selection tool
@@ -334,8 +324,6 @@ Output
 
 The output should be: A new derived series in the graph view and table view with aggregated values. Notice that some of the values re negative ("no data values")
 
-* * *
-
 ## HydroR ##
 
  _Procedure by Yoori Choi, 9/6/2011_
@@ -344,7 +332,7 @@ _(USU)_
 
 HydroDesktop Project/Data to use for this test:
 
-** [Jacobs_Well_Spring.zip](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/TestingProcedures_Jacobs_Well_Spring.zip?raw=true) **_(zip file contains the project file, database and all required files)_ _You can use the sample Jacobs_Well_Spring project that comes with HydroDesktop instead._
+**[Jacobs_Well_Spring.zip](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/TestingProcedures_Jacobs_Well_Spring.zip?raw=true)**_(zip file contains the project file, database and all required files)_ _You can use the sample Jacobs_Well_Spring project that comes with HydroDesktop instead._
 
 Testing procedure 1
 
@@ -371,9 +359,7 @@ The output of this function should be:
 
 a window showing the R time-series plot
 
-** ... **
-
-* * *
+**...**
 
 ## HydroModeler ##
 
@@ -385,11 +371,9 @@ _(Data for this test are included with the installer.)_
 
   _1\. Go to HydroDesktop Help - Extensions - HydroModeler
 
-  _2\. Open an existing model and accessing the output data_ ** Run Tutorial 1 ** - Quick Start in HydroModeler help
+  _2\. Open an existing model and accessing the output data_ **Run Tutorial 1** - Quick Start in HydroModeler help
 
-  _3\. Creating and running a model configuration              _ ** Run Tutorial 2 ** - Creating and running a model configuration
-
-* * *
+  _3\. Creating and running a model configuration              _ **Run Tutorial 2** - Creating and running a model configuration
 
 ## Web Map (Fetch Basemap) ##
 
@@ -427,8 +411,6 @@ The output of this function should be:
 
 The ESRI HydroBasemap with opacity set to 80% is visible. The selected basemap in the drop down is "ESRI Hydro Basemap" and selected opacity in the drop down is "80%".
 
-* * *
-
 ## EPA Delineator ##
 
 _Procedure by Dan Ames, 9/1/2011_
@@ -441,12 +423,12 @@ Limitations:
 
 HydroDesktop Project/Data to use for this test:
 
-** [Jacobs_Well_Spring.zip](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/TestingProcedures_Jacobs_Well_Spring.zip?raw=true) **
+**[Jacobs_Well_Spring.zip](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/TestingProcedures_Jacobs_Well_Spring.zip?raw=true)**
 
 Testing procedure
 
   1.  Ensure plugin is activated
-  2.  Open the project ** Jacobs_Well_Spring.dspx **
+  2.  Open the project **Jacobs_Well_Spring.dspx**
   3.  Click the "Delineate" Button.
   4.  Click near the site "Jacobs Well Spg nr Wimberley, TX
 
@@ -455,8 +437,6 @@ Output
 The output of this function should be:
 
 3 map layers (Watershed Point, Reaches, and Watersheds) in the map showing the watershed.
-
-* * *
 
 ## Metadata Fetcher ##
 
@@ -468,8 +448,6 @@ The output of this function should be:
 
 <div>http://drought.usu.edu/SNOTEL/cuahsi_1_1.asmx</div>
 
-* * *
-
 ## Help Files ##
 
 <div>_Procedure by Jiri Kadlec, 9/23/2011 (updated by Yoori Choi, 10/5/2011)_</div>
@@ -478,18 +456,18 @@ The output of this function should be:
 
 <div>
 
-1.  Select the Help tab
-2.  Click User Guide
-3.  Check that the table of contents includes the following items:
+  1.  Select the Help tab
+  2.  Click User Guide
+  3.  Check that the table of contents includes the following items:
 
 </div>
 
 <div>
 
-*   **General concepts**: WaterOneFlowService, Data Management, Search, Projects, Getting Help
-*   **Guide Books:**        Search and download data, Table tab, Using the Orb, Working with Databases
-*   **Extensions:**           EPA Tools, Fetch Basemap, HydroModeler, HydroR, Graph Tab, Edit View Tab, Metadata Fetcher
-*   **Version History**
+* **General concepts**: WaterOneFlowService, Data Management, Search, Projects, Getting Help
+* **Guide Books:**        Search and download data, Table tab, Using the Orb, Working with Databases
+* **Extensions:**           EPA Tools, Fetch Basemap, HydroModeler, HydroR, Graph Tab, Edit View Tab, Metadata Fetcher
+* **Version History**
 
 <div>Testing procedure 2:</div>
 
