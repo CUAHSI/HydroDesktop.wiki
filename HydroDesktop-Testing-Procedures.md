@@ -5,29 +5,26 @@ Before approving a release as a 'Recommended release', following integration tes
  
 ## General Guidelines ##
 
-
 Run the testing procedures as a regular, non-privileged user (log-in as admin, install HydroDesktop, log-out, log-in as a regular user, start HydroDesktop.
 
 To test correct processing of dates, times and numbers, it is recommended to also run the testing procedure with foreign language regional language settings (To change the settings in Windows, go to Control Panel - Language and Region - and change the language to Czech (Czech Republic) or to your favorite foreign language.
 
-* * *
 ## Sample Files for Testing ##
 
 Use the following shapefiles, project files and databases for the testing:
 
-**Jacobs_Well_Spring**  (Jacob's Well Spring project  - includes water temperature, discharge and precipitation data from the Blanco river watershed in Texas used in the HydroDesktop tutorial. This project comes pre-installed with HydroDesktop 1.4\. When you start HydroDesktop, select ** Open Existing Project - Jacobs_Well_Spring **.
+**Jacobs_Well_Spring**  (Jacob's Well Spring project  - includes water temperature, discharge and precipitation data from the Blanco river watershed in Texas used in the HydroDesktop tutorial. This project comes pre-installed with HydroDesktop 1.4\. When you start HydroDesktop, select **Open Existing Project - Jacobs_Well_Spring**.
 
-** elbe ** (Labe/Elbe river watershed - includes river catchments and administrative regions of the Czech Republic. This project comes pre-installed with HydroDesktop 1.4\. When you start HydroDesktop, select ** Open Existing Project - elbe **.
+**elbe** (Labe/Elbe river watershed - includes river catchments and administrative regions of the Czech Republic. This project comes pre-installed with HydroDesktop 1.4\. When you start HydroDesktop, select **Open Existing Project - elbe**.
 
-** [Dry_Creek.zip](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/TestingProcedures_Dry_Creek.zip?raw=true) ** (Dry Creek experimental watershed, Idaho)
+**[Dry_Creek.zip](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/TestingProcedures_Dry_Creek.zip?raw=true)** (Dry Creek experimental watershed, Idaho)
 
-** [Czechia.zip](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/TestingProcedures_Czechia.zip?raw=true) ** (Czechia HydroDeskop project - includes admin regions, rivers, and time series data from Central Europe)
+**[Czechia.zip](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/TestingProcedures_Czechia.zip?raw=true)** (Czechia HydroDeskop project - includes admin regions, rivers, and time series data from Central Europe)
 
-** [MEX_wat.zip](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/TestingProcedures_MEX_wat.zip?raw=true) ** (Mexico rivers)
+**[MEX_wat.zip](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/TestingProcedures_MEX_wat.zip?raw=true)** (Mexico rivers)
 
-* * *
 
-**Map Functions**
+## Map Functions ##
 
  _Procedures by Jiri Kadlec, 9/22/2011_
 
