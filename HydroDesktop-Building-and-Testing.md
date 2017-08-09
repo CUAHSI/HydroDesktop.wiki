@@ -78,12 +78,12 @@ Things that need to be tested:
 * Manual testing for Functional Approval:
 	* Run HydroDesktop Quick Start Guide [HydroDesktop Quick Start Guide](https://github.com/CUAHSI/HydroDesktop/wiki/HydroDesktop-Quick-Start-Guide)
 * Other Manual tasks (at present)
-# Does .NET framework get correctly installed on machines that don't have .NET Framework 2.0 or 3.5?
-# Launch HydroDesktop on 32bit and 64bit Windows operating systems.
-# Can we run a search (HIS Central option) and download data? With previous installers we tested the keywords: Streamflow, Nutrient, Nitrate Nitrogen and area: randomly selected county or HUC in the U.S.
-# Can we add or update web service metadata using metadata fetcher?
-# Can we display one or more data series using the graph view and table view?
-# Can we export of one or more of the data series to a text file.
+* Does .NET framework get correctly installed on machines that don't have .NET Framework 2.0 or 3.5?
+* Launch HydroDesktop on 32bit and 64bit Windows operating systems.
+* Can we run a search (HIS Central option) and download data? With previous installers we tested the keywords: Streamflow, Nutrient, Nitrate Nitrogen and area: randomly selected county or HUC in the U.S.
+* Can we add or update web service metadata using metadata fetcher?
+* Can we display one or more data series using the graph view and table view?
+* Can we export of one or more of the data series to a text file.
 
 # Publishing a Release
 * UPLOADS TO CODEPLEX AND THE SUBVERSION BRANCHING PORTION ARE NOT WORKING CORRECTLY *
