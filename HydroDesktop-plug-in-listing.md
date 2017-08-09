@@ -36,4 +36,5 @@ Tools!
 the svn path may be hidden and not visible via http browse
 
 | Plug-In Name | svn path | Reason |
-|  Search  | Source/Plugins/Search | Replaced by Search2 |
+| ------ | ------ | ------ |
+| Search | Source/Plugins/Search | Replaced by Search2 |
