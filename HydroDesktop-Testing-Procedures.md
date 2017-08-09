@@ -57,8 +57,7 @@ Testing Procedure 2 - View attribute table _(continue from 'Map Functions testin
 
 ## Data Discovery (Search and Download) ##
 
-__Procedure by Jiri Kadlec, 9/20/2011 (updated by YooriChoi, 10/6/2011, updated by Jiri Kadlec 1/24/2012)  
-__
+_Procedure by Jiri Kadlec, 9/20/2011 (updated by YooriChoi, 10/6/2011, updated by Jiri Kadlec 1/24/2012)_
 
 Limitations:
 
@@ -186,8 +185,7 @@ _Procedure by Yoori Choi, 9/22/2011 (updated by Jiri kadlec, 10/2/2011)_
 
 HydroDesktop Project/Data to use for this test:
 
-**[Jacobs_Well_Spring.zip](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/TestingProcedures_Jacobs_Well_Spring.zip?raw=true)**_(zip file contains the project file, database and all required files). You can use the sample Jacobs_Well_Spring project that comes with HydroDesktop instead.  
-_
+**[Jacobs_Well_Spring.zip](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/TestingProcedures_Jacobs_Well_Spring.zip?raw=true)**_(zip file contains the project file, database and all required files). You can use the sample Jacobs_Well_Spring project that comes with HydroDesktop instead._
 
 Testing procedure 1
 
@@ -256,8 +254,7 @@ Testing procedure 1 _(continue from 'Table View' testing procedure 1)_
 
 ## Edit View ##
 
-_Procedure by Yoori Choi, 10/4/2011 (Updated by Jiri Kadlec, 2/21/2012)  
-_
+_Procedure by Yoori Choi, 10/4/2011 (Updated by Jiri Kadlec, 2/21/2012)_
 
 HydroDesktop Project/Data to use for this test:
 
