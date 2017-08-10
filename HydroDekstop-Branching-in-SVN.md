@@ -2,14 +2,14 @@ Branching in the Codeplex SVN bridge does not always work,
 so for branching the hydrodesktop that has a lot of binaries, 
 we need to do it in steps
 
-# Summary
-# create folder
-# svn copy folders from trunk 
-# add externals
-# add build to teamcity
-# checkout instller Build folder
-## test installer build 
-# Configure the TeamCity build
+* Summary
+* create folder
+* svn copy folders from trunk 
+* add externals
+* add build to teamcity
+* checkout instller Build folder
+   * test installer build 
+* Configure the TeamCity build
 
 # Steps
 ## Branch in SVN
