@@ -18,28 +18,32 @@ In this step we are refactoring the ontology methods into a new class:
                 FillTree(tmpxmldoc.DocumentElement, treeviewOntology.Nodes);
             }
 ```
-	* note that in the code there are two places where the same file is read into an xml document. 
-	* We found a location where a fixed filename is used.
- {{tmpsyndoc.Load(Application.StartupPath + "\\Synonyms.xml");}}
-	* And, we have found another candiate for refactoring. We might consider moving these into the HdSearchOntologyRefinement.cs
-{{
+* note that in the code there are two places where the same file is read into an xml document. 
+* We found a location where a fixed filename is used.
+```sh
+tmpsyndoc.Load(Application.StartupPath + "\\Synonyms.xml");
+```
+* And, we have found another candiate for refactoring. We might consider moving these into the HdSearchOntologyRefinement.cs
+```sh
 private void FillTree(XmlNode node, TreeNodeCollection parentnode)
-}}
+```
 * Let's add a new setting, and for now, a static variable 
-	* open settings.settings (in your projects, you might have to open the project properties, and add a settings file) ![](RefactorSearchControlOntologyPart2_ 06_settings_synonyms.JPG)
+	* open settings.settings (in your projects, you might have to open the project properties, and add a settings file) ![](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/RefactorSearchControlOntologyPart2_06_settings_synonyms.JPG?raw=true)
 	* Add a private variable
-{{ private static readonly string _ontologySynonymsFilename = Properties.Settings.Default.synonymsFilename;
-}}
+```sh
+private static readonly string _ontologySynonymsFilename = Properties.Settings.Default.synonymsFilename;
+```
 	* Modify the code, and make it correct to use the Path.Combine which will make it platform independent.
-{{           tmpsyndoc.Load(Path.Combine(Application.StartupPath, _ontologySynonymsFilename));
-}}
+```sh
+tmpsyndoc.Load(Path.Combine(Application.StartupPath, _ontologySynonymsFilename));
+```
 * Determine if AddNodeToTree is candidate for refactoring
-	* FindUSages on  AddNodeToTree is used ![](RefactorSearchControlOntologyPart2_07_findUsageforAddtreeNode.JPG)
-	* It goes directly to the method, so there is one usage. If there are multiple usages, it will show a list ![](RefactorSearchControlOntologyPart2_ 08_usageforAddTreeNote.JPG)
-		* We look at the method that this calls CreateTreeNodeFromXmlNode(XmlNode node)![](RefactorSearchControlOntologyPart2_09_CreateTreeNode.JPG)
+	* FindUSages on  AddNodeToTree is used ![](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/RefactorSearchControlOntologyPart2_07_findUsageforAddtreeNode.JPG?raw=true)
+	* It goes directly to the method, so there is one usage. If there are multiple usages, it will show a list ![](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/RefactorSearchControlOntologyPart2_08_usageforAddTreeNote.JPG?raw=true)
+		* We look at the method that this calls CreateTreeNodeFromXmlNode(XmlNode node)![](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/RefactorSearchControlOntologyPart2_09_CreateTreeNode.JPG?raw=true)
 			* it modifies the UI. so this is not a good case for refactoing.
 * But, we should refactor this so that the file(s) are read by only one class
-{code:c#}
+```sh
    public  class HdSearchOntologyHelper
     {
         private static readonly string _ontologyFilename = Properties.Settings.Default.ontologyFilename;
@@ -65,10 +69,10 @@ private void FillTree(XmlNode node, TreeNodeCollection parentnode)
        {
 
        }
-{code:c#}
+```
 
 Fill the methods in
-{code:c#}
+```sh
  public static XmlDocument ReadOntologyXmlFile()
        {
            return ReadXmlFile(_ontologyFilename);
@@ -91,11 +95,11 @@ Fill the methods in
            tmpxmldoc.Load(Path.Combine(Application.StartupPath, filename));
            return tmpxmldoc;
        }
-{code:c#}
+```
 
 Now refactor in SearchControl.cs
 
-{code:c#}
+```sh
  private void button10_Click(object sender, EventArgs e)
         {
             try
@@ -125,9 +129,9 @@ Now refactor in SearchControl.cs
                 }
             }
         }
-{code:c#}
+```
 Wait, discover that Smboology.xml is read from a different location:
-{code:c#}
+```sh
  private void listBox1_MouseUp(object sender, MouseEventArgs e)
         {
             tboTypeKeyword.Text = "";
@@ -155,10 +159,10 @@ Wait, discover that Smboology.xml is read from a different location:
                 FindInTreeView(treeviewOntology.Nodes, tboTypeKeyword.Text);
             }
         }
-{code:c#}
+```
 
 And finnaly the orginal location:
-{code:c#}
+```sh
        //Run the Search
         private SearchCriteria GetSearchParameters()
         {
@@ -178,20 +182,21 @@ And finnaly the orginal location:
 			RefineKeywordList ( searchCritria.keywords, ontologyXml );
             /* this region to be refactored /*/
 		}
-{code:c#}
-The refactored method RefineKeywordList is flagged as red ![](RefactorSearchControlOntologyPart2_10_refactoredMethodError.JPG)
+```
+The refactored method RefineKeywordList is flagged as red ![](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/RefactorSearchControlOntologyPart2_10_refactoredMethodError.JPG?raw=true)
 
 Go into: HdSearchOntologyHelper.cs
 
 make RefineKeywordList public 
-{{
+```sh
         public void RefineKeywordList(List<string> KeywordList, XmlDocument OntologyXml)
-}}
+```
 Now let's use this:
-{{          var ontologyHelper = new HdSearchOntologyHelper();
-            ontologyHelper.RefineKeywordList(searchCritria.keywords, ontologyXml);
-}}
+```sh
+        var ontologyHelper = new HdSearchOntologyHelper();
+        ontologyHelper.RefineKeywordList(searchCritria.keywords, ontologyXml);
+```
  
- Now let's build the project ![](RefactorSearchControlOntologyPart2_11_buildsucceeded.JPG)
+ Now let's build the project ![](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/RefactorSearchControlOntologyPart2_11_buildsucceeded.JPG?raw=true)
  
  Next step is to futher refactor, and create tests
