@@ -14,4 +14,4 @@ To refactor a method we need to Plan:
 
 * [RefactorSearchControlOntologyPart1](RefactorSearchControlOntologyPart1)
 * [RefactorSearchControlOntologyPart2](RefactorSearchControlOntologyPart2)
-* [RefactorSearchControlOntologyPart3](RefactorSearchControlOntologyPart3)
+* [RefactorSearchControlOntologyPart3](RefactorSearchControlOntologyPart3)(None)
