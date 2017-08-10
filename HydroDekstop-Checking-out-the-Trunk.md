@@ -26,8 +26,7 @@ Documentation https://hydrodesktop.svn.codeplex.com/svn/Documentation
 ```
 
 This command was
-
-_svn propset svn:externals -F subversion.externals.txt . _
+_svn propset svn:externals -F subversion.externals.txt ._
 
 To see this, click on the trunk
 ![](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/HydroDekstop%20Checking%20out%20the%20Trunk_svn_tortoisesvn_properitesMenu.JPG?raw=true)
