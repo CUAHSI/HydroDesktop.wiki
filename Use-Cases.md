@@ -1,0 +1,2 @@
+Use cases help guide software development.  Here are some use cases that we'd like HydroDesktop to be able to handle.
+[HydroDesktop Use Case - Get Streamflow.pdf](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/Use%20Cases_HydroDesktop%20Use%20Case%20-%20Get%20Streamflow.pdf?raw=true)
