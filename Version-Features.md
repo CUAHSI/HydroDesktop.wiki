@@ -1,5 +1,3 @@
-<div class="wikidoc">
-
 # Roadmap
 
 **Version 1.6 will include improved/updated existing functionality. Goals for version 1.6 include:**
@@ -24,41 +22,41 @@ The following is a list of major features that have been added to, or are schedu
 
 <tr>
 
-<td>Feature</td>
+<td>**Feature**</td>
 
-<td>Issue  
-Number</td>
+<td>**Issue  
+Number**</td>
 
-<td>Version 0.7  
-Final</td>
+<td>**Version 0.7  
+Final **</td>
 
-<td>Version 1.0  
-Final</td>
+<td>**Version 1.0  
+Final **</td>
 
-<td>Version 1.1  
-Alpha</td>
+<td>**Version 1.1  
+Alpha**</td>
 
-<td>Version 1.1  
-Final</td>
+<td>**Version 1.1  
+Final **</td>
 
-<td>Version 1.2  
-Final</td>
+<td>**Version 1.2  
+Final **</td>
 
 <td>
 
-Version 1.3
+**Version 1.3**
 
 </td>
 
 <td>
 
-Version 1.4 Final
+**Version 1.4 Final**
 
 </td>
 
 <td>
 
-Version 1.5
+**Version 1.5**
 
 </td>
 
@@ -101,6 +99,9 @@ HIS Conf.](http://his.cuahsi.org/conference2011/) </td>
 
 <td>GIS View</td>
 
+<td>  
+</td>
+
 <td>X</td>
 
 <td>X</td>
@@ -122,6 +123,9 @@ HIS Conf.](http://his.cuahsi.org/conference2011/) </td>
 <tr>
 
 <td>Search and Download Data</td>
+
+<td>  
+</td>
 
 <td>X</td>
 
@@ -145,6 +149,9 @@ HIS Conf.](http://his.cuahsi.org/conference2011/) </td>
 
 <td>Graph View Plugin</td>
 
+<td>  
+</td>
+
 <td>X</td>
 
 <td>X</td>
@@ -166,6 +173,9 @@ HIS Conf.](http://his.cuahsi.org/conference2011/) </td>
 <tr>
 
 <td>Table View Plugin</td>
+
+<td>  
+</td>
 
 <td>X</td>
 
@@ -189,6 +199,9 @@ HIS Conf.](http://his.cuahsi.org/conference2011/) </td>
 
 <td>HydroModeler</td>
 
+<td>  
+</td>
+
 <td>X</td>
 
 <td>X</td>
@@ -210,6 +223,9 @@ HIS Conf.](http://his.cuahsi.org/conference2011/) </td>
 <tr>
 
 <td>Data Series Export</td>
+
+<td>  
+</td>
 
 <td>X</td>
 
@@ -233,6 +249,12 @@ HIS Conf.](http://his.cuahsi.org/conference2011/) </td>
 
 <td>New Simplified Layout with Ribbon Control</td>
 
+<td>  
+</td>
+
+<td>  
+</td>
+
 <td>X</td>
 
 <td>X</td>
@@ -252,6 +274,12 @@ HIS Conf.](http://his.cuahsi.org/conference2011/) </td>
 <tr>
 
 <td>Online Basemaps</td>
+
+<td>  
+</td>
+
+<td>  
+</td>
 
 <td>X</td>
 
@@ -273,6 +301,12 @@ HIS Conf.](http://his.cuahsi.org/conference2011/) </td>
 
 <td>Integrated Search Panel</td>
 
+<td>  
+</td>
+
+<td>  
+</td>
+
 <td>X</td>
 
 <td>X</td>
@@ -292,6 +326,12 @@ HIS Conf.](http://his.cuahsi.org/conference2011/) </td>
 <tr>
 
 <td>Ontology Tree View</td>
+
+<td>  
+</td>
+
+<td>  
+</td>
 
 <td>X</td>
 
@@ -313,6 +353,12 @@ HIS Conf.](http://his.cuahsi.org/conference2011/) </td>
 
 <td>Time Series Data Editor</td>
 
+<td>  
+</td>
+
+<td>  
+</td>
+
 <td>X</td>
 
 <td>X</td>
@@ -333,6 +379,12 @@ HIS Conf.](http://his.cuahsi.org/conference2011/) </td>
 
 <td>HydroR Plugin</td>
 
+<td>  
+</td>
+
+<td>  
+</td>
+
 <td>X</td>
 
 <td>X</td>
@@ -352,6 +404,12 @@ HIS Conf.](http://his.cuahsi.org/conference2011/) </td>
 <tr>
 
 <td>Open and Save Project Files</td>
+
+<td>  
+</td>
+
+<td>  
+</td>
 
 <td>X</td>
 
@@ -375,6 +433,12 @@ HIS Conf.](http://his.cuahsi.org/conference2011/) </td>
 
 <td>5457</td>
 
+<td>  
+</td>
+
+<td>  
+</td>
+
 <td>X</td>
 
 <td>X</td>
@@ -397,6 +461,9 @@ HIS Conf.](http://his.cuahsi.org/conference2011/) </td>
 
 <td>X</td>
 
+<td>  
+</td>
+
 <td>X</td>
 
 <td>X</td>
@@ -417,6 +484,12 @@ HIS Conf.](http://his.cuahsi.org/conference2011/) </td>
 <td>Integration of Synonym Keywords with Ontology Tree View</td>
 
 <td>6730</td>
+
+<td>  
+</td>
+
+<td>  
+</td>
 
 <td>X</td>
 
@@ -439,6 +512,12 @@ HIS Conf.](http://his.cuahsi.org/conference2011/) </td>
 
 <td>6775</td>
 
+<td>  
+</td>
+
+<td>  
+</td>
+
 <td>X</td>
 
 <td>X</td>
@@ -460,6 +539,15 @@ HIS Conf.](http://his.cuahsi.org/conference2011/) </td>
 
 <td>5598</td>
 
+<td>  
+</td>
+
+<td>  
+</td>
+
+<td>  
+</td>
+
 <td>X</td>
 
 <td>X</td>
@@ -475,6 +563,16 @@ HIS Conf.](http://his.cuahsi.org/conference2011/) </td>
 <tr>
 
 <td>Download manager using multi-threading</td>
+
+<td> </td>
+
+<td> </td>
+
+<td> </td>
+
+<td> </td>
+
+<td> </td>
 
 <td>X</td>
 
@@ -492,6 +590,20 @@ HIS Conf.](http://his.cuahsi.org/conference2011/) </td>
 
 <td>4180</td>
 
+<td>  
+</td>
+
+<td>  
+</td>
+
+<td>  
+</td>
+
+<td>  
+</td>
+
+<td> </td>
+
 <td>O</td>
 
 <td>O</td>
@@ -505,6 +617,20 @@ HIS Conf.](http://his.cuahsi.org/conference2011/) </td>
 <td>Generic Time Series Data Import</td>
 
 <td>6070</td>
+
+<td>  
+</td>
+
+<td>  
+</td>
+
+<td>  
+</td>
+
+<td>  
+</td>
+
+<td> </td>
 
 <td>O</td>
 
@@ -520,6 +646,20 @@ HIS Conf.](http://his.cuahsi.org/conference2011/) </td>
 
 <td>5482</td>
 
+<td>  
+</td>
+
+<td>  
+</td>
+
+<td>  
+</td>
+
+<td>  
+</td>
+
+<td> </td>
+
 <td>?</td>
 
 <td>O</td>
@@ -534,6 +674,20 @@ HIS Conf.](http://his.cuahsi.org/conference2011/) </td>
 
 <td>6776</td>
 
+<td>  
+</td>
+
+<td>  
+</td>
+
+<td>  
+</td>
+
+<td>  
+</td>
+
+<td> </td>
+
 <td>O</td>
 
 <td>X</td>
@@ -546,6 +700,29 @@ HIS Conf.](http://his.cuahsi.org/conference2011/) </td>
 
 <td>Time series data import from text file or from Excel</td>
 
+<td>  
+</td>
+
+<td>  
+</td>
+
+<td>  
+</td>
+
+<td>  
+</td>
+
+<td>  
+</td>
+
+<td> </td>
+
+<td>  
+</td>
+
+<td>  
+</td>
+
 <td>X</td>
 
 </tr>
@@ -553,6 +730,22 @@ HIS Conf.](http://his.cuahsi.org/conference2011/) </td>
 <tr>
 
 <td>Interpolation tool</td>
+
+<td> </td>
+
+<td> </td>
+
+<td> </td>
+
+<td> </td>
+
+<td> </td>
+
+<td> </td>
+
+<td> </td>
+
+<td> </td>
 
 <td>X</td>
 
@@ -562,6 +755,22 @@ HIS Conf.](http://his.cuahsi.org/conference2011/) </td>
 
 <td>Extension Manager - get and update extensions from online</td>
 
+<td> </td>
+
+<td> </td>
+
+<td> </td>
+
+<td> </td>
+
+<td> </td>
+
+<td> </td>
+
+<td> </td>
+
+<td> </td>
+
 <td>X</td>
 
 </tr>
@@ -570,6 +779,22 @@ HIS Conf.](http://his.cuahsi.org/conference2011/) </td>
 
 <td>Get Sample projects with spatial data from online (File-open sample project) </td>
 
+<td> </td>
+
+<td> </td>
+
+<td> </td>
+
+<td> </td>
+
+<td> </td>
+
+<td> </td>
+
+<td> </td>
+
+<td> </td>
+
 <td>X</td>
 
 </tr>
@@ -577,6 +802,22 @@ HIS Conf.](http://his.cuahsi.org/conference2011/) </td>
 <tr>
 
 <td>Attribute table with sorting and filtering</td>
+
+<td> </td>
+
+<td> </td>
+
+<td> </td>
+
+<td> </td>
+
+<td> </td>
+
+<td> </td>
+
+<td> </td>
+
+<td> </td>
 
 <td>X</td>
 
@@ -591,4 +832,3 @@ HIS Conf.](http://his.cuahsi.org/conference2011/) </td>
 
 [**HydroDesktop 1.3 New Feature specification (.pdf)**](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/Version%20Features_HD_1.3_Features.pdf?raw=true)
 
-</div>
