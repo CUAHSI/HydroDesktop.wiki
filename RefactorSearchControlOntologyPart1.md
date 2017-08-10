@@ -10,15 +10,14 @@ SeachControl.cs
 	* calls HisCentralSearcher.cs to to the actual calls
 * Calls downloader.cs
 * contains logic to handle "Ontology"
-	* 		/// Modifies the input keyword list by removing redundant or otherwise unnecessary items for efficient searching.
+	* Modifies the input keyword list by removing redundant or otherwise unnecessary items for efficient searching.
 
-We want to refactor the ontology into a separate class. We have already moved all the logic to get a SearchCntieria object from 
-the form into a method 
-{code:c#}
- private SearchCriteria GetSearchParameters(){}
-{code:c#}
+We want to refactor the ontology into a separate class. We have already moved all the logic to get a SearchCntieria object from the form into a method 
+```sh
+private SearchCriteria GetSearchParameters(){}
+```
 In GetSearchParameters is one set of lines that handle the ontology 
-{code:c#}
+```sh
  /* this region to be refactored /*/
 			// Validate and refine the list of keywords.
 			string ontologyFilePath = GetOntologyFilePath ();
@@ -26,15 +25,15 @@ In GetSearchParameters is one set of lines that handle the ontology
 			ontologyXml.Load ( ontologyFilePath );
 			RefineKeywordList ( searchCritria.keywords, ontologyXml );
             /* this region to be refactored /*/
-{code:c#}
+```
 The code is well isolated, already. There are two internal methods called
-* GetOntologyFilePath ()
-*  RefineKeywordList ( searchCritria.keywords, ontologyXml )
+* GetOntologyFilePath()
+* RefineKeywordList(searchCritria.keywords, ontologyXml )
 Also, note that the RefineKeywordList Method is defined to be easily testable (in addition to being easily refactorable).
 It passes in two items, and hopefully, is independent on internal
 
 At the end of the file at the methods that need to be moved. I've already added some notes.
-{code:c#}
+```sh
 #region Ontology Utilities
         /* for refatoring
          * we need a set of test cases
@@ -298,4 +297,4 @@ At the end of the file at the methods that need to be moved. I've already added 
 		}
 
 		#endregion
-{code:c#}
+```
