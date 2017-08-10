@@ -1,5 +1,3 @@
-<div class="wikidoc">
-
 # Mailing list
 
 When you begin development of code for Hydrodesktop, please sign up for the developer mailing list:
@@ -109,5 +107,3 @@ Here is the source code for the Search and Discovery Tool that James Seppi devel
 # Logos and Icons
 
 [HydroDesktop.ico](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/Developer%20Documentation_HydroDesktop.ico?raw=true)
-
-</div>
