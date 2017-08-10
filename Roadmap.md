@@ -11,6 +11,12 @@ Many of these tasks are DotSpatial related tasks.
 
 <td>Work Item Group</td>
 
+<td></td>
+
+<td></td>
+
+<td></td>
+
 <td>
 
 Week 4
@@ -57,6 +63,10 @@ Write help for Search (Tim)
 
 </td>
 
+<td> </td>
+
+<td> </td>
+
 </tr>
 
 <tr>
@@ -94,6 +104,8 @@ developer documentation
 HydroDesktop databases
 
 </td>
+
+<td> </td>
 
 </tr>
 
@@ -133,6 +145,10 @@ attribute table
 
 </td>
 
+<td> </td>
+
+<td> </td>
+
 </tr>
 
 <tr>
@@ -157,11 +173,19 @@ and image layers
 
 </td>
 
+<td> </td>
+
+<td> </td>
+
+<td> </td>
+
 </tr>
 
 <tr>
 
 <td>Selection</td>
+
+<td></td>
 
 <td>
 
@@ -174,6 +198,8 @@ interaction
 Be able to remove features from the selection.
 
 </td>
+
+<td></td>
 
 <td> 
 
@@ -216,6 +242,10 @@ dropdown
 <td> Integration of metadata fetcher  
 </td>
 
+<td> </td>
+
+<td> </td>
+
 </tr>
 
 <tr>
@@ -236,6 +266,12 @@ dropdown
 
 </td>
 
+<td> </td>
+
+<td> </td>
+
+<td> </td>
+
 </tr>
 
 <tr>
@@ -251,13 +287,25 @@ dropdown
 <td> publish packages on myget.org  
 </td>
 
+<td> </td>
+
+<td> </td>
+
 </tr>
 
 <tr>
 
 <td>Time Series Data Grouping</td>
 
+<td></td>
+
 <td> Write functional specification for time series layer grouping (J)</td>
+
+<td> </td>
+
+<td> </td>
+
+<td> </td>
 
 </tr>
 
@@ -273,7 +321,13 @@ dropdown
 
 </td>
 
+<td> </td>
+
+<td> </td>
+
 <td> improve proj4string - esristring translation by using a lookup table</td>
+
+<td> </td>
 
 </tr>
 
@@ -281,9 +335,17 @@ dropdown
 
 <td>WMS</td>
 
+<td>  
+</td>
+
+<td>  
+</td>
+
 <td>  Study WMS standard and look for existing libraries</td>
 
 <td> Add general WMS support to WebMap plugin </td>
+
+<td> </td>
 
 </tr>
 
@@ -291,7 +353,17 @@ dropdown
 
 <td>NetCDF</td>
 
+<td>   
+</td>
+
+<td>   
+</td>
+
+<td> </td>
+
 <td>Test opening various NetCDF files in MW 6</td>
+
+<td> </td>
 
 </tr>
 
