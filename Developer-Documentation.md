@@ -96,7 +96,7 @@ Also, watch the codeplex discussions
 
 # CZO Desktop Build
 
-*   [Customization for CZO](/wikipage?title=Customization%20for%20CZO&referringTitle=Developer%20Documentation)
+*   [Customization for CZO](https://github.com/CUAHSI/HydroDesktop/wiki/Customization-for-CZO)
 
 For coding conventions, please see the MapWindow conventions at [http://www.mapwindow.org/wiki/index.php/MapWindow6:CodeConventions](http://www.mapwindow.org/wiki/index.php/MapWindow6:CodeConventions).  
 
