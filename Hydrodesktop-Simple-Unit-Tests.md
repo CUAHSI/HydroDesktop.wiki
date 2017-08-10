@@ -135,10 +135,7 @@ Using features of .net 3.5 we can simplify this, and let the .net determine the 
 var featureMock = new Moq.Mock<List<IFeature>>();
 var area = featureMock.Object;
 ```
-
-
-
-{{
+```sh
  [Test()](Test())
         public void FeatureCriteria()
         {
@@ -158,6 +155,6 @@ var area = featureMock.Object;
             Assert.That(criteria.BoundinBoxSearch == false);
 
         }
-}}
+```
 
 The above is a simple case. But you can see that if a user wishes to add a different type of area object, you will be able to insure that the code will work as expected.
