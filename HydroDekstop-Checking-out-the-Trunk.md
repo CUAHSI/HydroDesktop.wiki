@@ -20,12 +20,13 @@ In order to work with a branch checkout
 
 ### the trunk uses Subvserion externals
 A file with the lines:
-{{
+```sh
 Maps https://hydrodesktop.svn.codeplex.com/svn/Maps
 Documentation https://hydrodesktop.svn.codeplex.com/svn/Documentation
-}}
+```
 
-This command was 
+This command was
+
 _svn propset svn:externals -F subversion.externals.txt . _
 
 To see this, click on the trunk
