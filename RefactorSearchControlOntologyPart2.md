@@ -1,6 +1,6 @@
 In this step we are refactoring the ontology methods into a new class:
 
-* Create a new class, HdSearchOntologyRefinement.cs ![]https://github.com/CUAHSI/HydroDesktop/blob/master/docs/RefactorSearchControlOntologyPart2_01_NewClass.JPG?raw=true)
+* Create a new class, HdSearchOntologyRefinement.cs ![](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/RefactorSearchControlOntologyPart2_01_NewClass.JPG?raw=true)
 * copy over the ontology method from the SearchControl.cs to the new 
 * I am using JetBrains Resharper, so I add the using fo using resharper ![](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/RefactorSearchControlOntologyPart2_02_Resharper_handleMissingUsings.JPG?raw=true)
 * I note that one line appears to have an error ![](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/RefactorSearchControlOntologyPart2_03_errorInGetOntologyMethod.JPG?raw=true)
