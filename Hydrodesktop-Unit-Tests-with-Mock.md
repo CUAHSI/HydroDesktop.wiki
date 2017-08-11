@@ -1,6 +1,6 @@
 This will need to be replaced with a mock that uses Hydrodesktop interfaces. But
 
-From the [HISCentral Agent tests (None)], we have three use cases
+From the [HISCentral Agent tests (None)](), we have three use cases
 * All servers work
 * All servers fail
 * one server works, others fail.
