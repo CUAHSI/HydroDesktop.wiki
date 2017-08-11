@@ -12,7 +12,7 @@ CodePlex provides a link to download the entire source code library. This is don
 
 ## Downloading Code Using TortoiseHG Mercurial Client
 
-A better way to get the application is to use a subversion client tool. I recommend the program, TortoiseHG, which I believe is being used by most everyone on this project. You can download Tortoise HG from the following site: [http://tortoisehg.bitbucket.org/](http://tortoisehg.bitbucket.org/). A better way to get the application is to use a subversion client tool. I recommend the program, TortoiseHG, which I believe is being used by most everyone on this project. You can download Tortoise HG from the following site: [url](http://tortoisehg.bitbucket.org/)  
+A better way to get the application is to use a subversion client tool. I recommend the program, TortoiseHG, which I believe is being used by most everyone on this project. You can download Tortoise HG from the following site: [http://tortoisehg.bitbucket.org/](http://tortoisehg.bitbucket.org/). A better way to get the application is to use a subversion client tool. I recommend the program, TortoiseHG, which I believe is being used by most everyone on this project. You can download Tortoise HG from the following site: [http://tortoisehg.bitbucket.org/](http://tortoisehg.bitbucket.org/)  
 
 Steps to use TortoiseHG to get HydroDesktop includSteps to use TortoiseHG to get HydroDesktop are:
 
@@ -20,7 +20,7 @@ Steps to use TortoiseHG to get HydroDesktop includSteps to use TortoiseHG to get
 2.  Install it on your computer (may require a reboot)
 3.  Open a file browser and navigate to the location where you want to place your HydroDesktop files 
 4.  Right click in that folder and from the context menu that opens select "Tortoise HG - Clone# Right click in that folder and from the context menu that opens select "Tortoise HG - Clone"
-5.  A dialog box will open. In that dialog box enter the following for "Source path": [https://hg01.codeplex.com/hydrodesktop](https://hg01.codeplex.com/hydrodeskto# A dialog box will open. In that dialog box enter the following for "Source path": [url:https://hg01.codeplex.com/hydrodesktop)
+5.  A dialog box will open. In that dialog box enter the following for "Source path": [https://hg01.codeplex.com/hydrodesktop](https://hg01.codeplex.com/hydrodesktop) # A dialog box will open. In that dialog box enter the following for "Source path": [https://hg01.codeplex.com/hydrodesktop](https://hg01.codeplex.com/hydrodesktop)
 6.  In "Destination Path", enter an appropriate local file path where you want to place the files (for example: "c:\dev\hydrodesktop
 7.  In Options, check the "Use uncompressed transfer" checkbox.
 8.  Click Clone. This will initiate a download of the full repository directly to the specified folder, and it will be "set up" for running from that location.
