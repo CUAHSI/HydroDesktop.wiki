@@ -12,7 +12,7 @@ CodePlex provides a link to download the entire source code library. This is don
 
 ## Downloading Code Using TortoiseHG Mercurial Client
 
-A better way to get the application is to use a subversion client tool. I recommend the program, TortoiseHG, which I believe is being used by most everyone on this project. You can download Tortoise HG from the following site: [http://tortoisehg.bitbucket.org/](http://tortoisehg.bitbucket.org/A better way to get the application is to use a subversion client tool. I recommend the program, TortoiseHG, which I believe is being used by most everyone on this project. You can download Tortoise HG from the following site: [url:http://tortoisehg.bitbucket.org/)  
+A better way to get the application is to use a subversion client tool. I recommend the program, TortoiseHG, which I believe is being used by most everyone on this project. You can download Tortoise HG from the following site: [http://tortoisehg.bitbucket.org/](http://tortoisehg.bitbucket.org/). A better way to get the application is to use a subversion client tool. I recommend the program, TortoiseHG, which I believe is being used by most everyone on this project. You can download Tortoise HG from the following site: [url](http://tortoisehg.bitbucket.org/)  
 
 Steps to use TortoiseHG to get HydroDesktop includSteps to use TortoiseHG to get HydroDesktop are:
 
@@ -26,13 +26,13 @@ Steps to use TortoiseHG to get HydroDesktop includSteps to use TortoiseHG to get
 8.  Click Clone. This will initiate a download of the full repository directly to the specified folder, and it will be "set up" for running from that location.
 9.  Right-click on your HydroDesktop folder in Windows Explorer and choose TortoiseHG - Update. This will make the code up to date with most recent changes on codeplex.
 
-Read the [Detailed Tutorial](https://www.codeplex.com/Download?ProjectName=hydrodesktop&DownloadId=238329) for using TortoiseHG with HydroDesktop  
+Read the [Detailed Tutorial](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/Documentation_HydroDesktop%20Tutorial%20-%20Jacob's%20Well.pdf?raw=true) for using TortoiseHG with HydroDesktop  
 
-![hg_clone.png](http://i3.codeplex.com/Download?ProjectName=hydrodesktop&DownloadId=238328 "hg_clone.png")
+![hg_clone.png](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/Getting%20HydroDesktop_hg_clone.png?raw=true)
 
 ## Building HydroDesktop from the Source Code Repository
 
-[Tutorial: Build HydroDesktop from Source Code](http://download-codeplex.sec.s-msft.com/Download?ProjectName=hydrodesktop&DownloadId=699619 "Build HydroDesktop from Source (docx)") ([.pdf](http://download-codeplex.sec.s-msft.com/Download?ProjectName=hydrodesktop&DownloadId=699622 ".pdf") [.docx](http://download-codeplex.sec.s-msft.com/Download?ProjectName=hydrodesktop&DownloadId=699619))
+Tutorial: Build HydroDesktop from Source Code ([.pdf](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/Getting%20HydroDesktop_Build_HydroDesktop_From_Source.pdf?raw=true) [.docx](https://github.com/CUAHSI/HydroDesktop/blob/master/docs/Getting%20HydroDesktop_Build_HydroDesktop_From_Source.docx?raw=true))
 
 First, install IronPython, or some other library with Microsoft.Scripting.Hosting.
 
